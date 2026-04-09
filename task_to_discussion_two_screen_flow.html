@@ -1,0 +1,247 @@
+
+<h2 class="sr-only">Two-screen flow: task panel with discuss CTA leading to conversation creation modal</h2>
+
+<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 13px; color: #1A202C;">
+
+<div style="display: flex; align-items: center; gap: 8px; margin-bottom: 16px;">
+  <span style="font-size: 11px; font-weight: 600; color: #94A3B8; text-transform: uppercase; letter-spacing: 1px;">Screen 1</span>
+  <span style="font-size: 11px; color: #94A3B8;">Task detail panel</span>
+  <svg width="20" height="12" viewBox="0 0 20 12" fill="none"><path d="M2 6h16M14 2l4 4-4 4" stroke="#94A3B8" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <span style="font-size: 11px; font-weight: 600; color: #94A3B8; text-transform: uppercase; letter-spacing: 1px;">Screen 2</span>
+  <span style="font-size: 11px; color: #94A3B8;">Conversation creation (modal)</span>
+</div>
+
+<div style="display: grid; grid-template-columns: 340px minmax(0,1fr); gap: 24px; align-items: start;">
+
+  <!-- SCREEN 1: Task detail panel -->
+  <div style="background: #fff; border: 1px solid #E2E8F0; border-radius: 10px; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.05);">
+
+    <div style="padding: 11px 14px; border-bottom: 1px solid #E2E8F0; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; background: #fff;">
+      <span style="font-size: 14px; font-weight: 600; color: #0F172A;">Task</span>
+      <div style="display: flex; align-items: center; gap: 7px;">
+        <div style="display: flex; align-items: center; gap: 4px; color: #0D9488; font-size: 11px; font-weight: 500; cursor: pointer;">
+          <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="#0D9488" stroke-width="1.3"/><path d="M5.5 8l1.8 1.8 3.2-3.6" stroke="#0D9488" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Complete task
+        </div>
+        <svg width="13" height="13" viewBox="0 0 16 16" fill="none" style="cursor: pointer;"><circle cx="8" cy="3.5" r="1.1" fill="#94A3B8"/><circle cx="8" cy="8" r="1.1" fill="#94A3B8"/><circle cx="8" cy="12.5" r="1.1" fill="#94A3B8"/></svg>
+        <svg width="13" height="13" viewBox="0 0 16 16" fill="none" style="cursor: pointer;"><path d="M4 4l8 8M12 4L4 12" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </div>
+    </div>
+
+    <div style="padding: 12px 14px;">
+
+      <div style="background: #F8FAFC; border-radius: 6px; padding: 9px 11px; margin-bottom: 10px;">
+        <p style="font-size: 12px; font-weight: 600; color: #0F172A; margin: 0;">Mr. ALBERT Claude
+          <span style="display: inline-flex; align-items: center; justify-content: center; width: 14px; height: 14px; background: #DBEAFE; border-radius: 50%; margin-left: 3px; vertical-align: middle;">
+            <svg width="7" height="7" viewBox="0 0 12 12" fill="none"><path d="M6 0a6 6 0 100 12A6 6 0 006 0zm3 4.5l-3.5 3.5L3 5.5" stroke="#2563EB" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+          </span>
+        </p>
+        <p style="font-size: 10px; color: #64748B; margin: 2px 0 0;">Male · 04/04/2019 (7 yrs) · 06 34 22 43 63</p>
+      </div>
+
+      <div style="border: 1px solid #E2E8F0; border-radius: 6px; padding: 9px 11px; margin-bottom: 10px;">
+        <p style="font-size: 9px; font-weight: 500; color: #94A3B8; margin: 0 0 2px; text-transform: uppercase; letter-spacing: 0.3px;">Task description</p>
+        <p style="font-size: 12px; color: #0F172A; margin: 0;">Call back regarding results</p>
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 4px; margin-bottom: 10px;">
+        <span style="background: #DBEAFE; color: #1E40AF; font-size: 10px; font-weight: 500; padding: 2px 7px; border-radius: 3px;">Results</span>
+        <svg width="10" height="10" viewBox="0 0 12 12" fill="none" style="cursor: pointer;"><path d="M3 3l6 6M9 3L3 9" stroke="#94A3B8" stroke-width="1.3" stroke-linecap="round"/></svg>
+      </div>
+
+      <p style="font-size: 10px; color: #94A3B8; margin: 0 0 10px;">Created by Guillaume Demo, Jan 28, 2026 at 08:47</p>
+
+      <div style="margin-bottom: 8px;">
+        <p style="font-size: 9px; font-weight: 500; color: #94A3B8; margin: 0 0 3px; text-transform: uppercase; letter-spacing: 0.3px;">Assigned to</p>
+        <div style="border: 1px solid #E2E8F0; border-radius: 5px; padding: 6px 8px; display: flex; align-items: center; justify-content: space-between;">
+          <div style="display: flex; align-items: center; gap: 6px;">
+            <div style="width: 20px; height: 20px; border-radius: 50%; background: #8B5CF6; display: flex; align-items: center; justify-content: center; font-size: 8px; color: #fff; font-weight: 600;">ND</div>
+            <span style="font-size: 11px; color: #0F172A;">Nathalie Deruytter</span>
+          </div>
+          <svg width="8" height="5" viewBox="0 0 8 5" fill="none"><path d="M1 1l3 3 3-3" stroke="#94A3B8" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+      </div>
+
+      <div style="display: flex; gap: 7px; margin-bottom: 8px;">
+        <div style="flex: 1;">
+          <p style="font-size: 9px; font-weight: 500; color: #94A3B8; margin: 0 0 3px; text-transform: uppercase; letter-spacing: 0.3px;">Calendar</p>
+          <div style="border: 1px solid #E2E8F0; border-radius: 5px; padding: 6px 8px; display: flex; align-items: center; justify-content: space-between;">
+            <span style="font-size: 11px; color: #0F172A;">Daboul G.</span>
+            <svg width="8" height="5" viewBox="0 0 8 5" fill="none"><path d="M1 1l3 3 3-3" stroke="#94A3B8" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+        </div>
+        <div style="flex: 1;">
+          <p style="font-size: 9px; font-weight: 500; color: #94A3B8; margin: 0 0 3px; text-transform: uppercase; letter-spacing: 0.3px;">Due date</p>
+          <div style="border: 1px solid #E2E8F0; border-radius: 5px; padding: 6px 8px; display: flex; align-items: center; justify-content: space-between;">
+            <span style="font-size: 11px; color: #0F172A;">02/05/2026</span>
+            <svg width="11" height="11" viewBox="0 0 14 14" fill="none"><rect x="1.5" y="2.5" width="11" height="9.5" rx="1.5" stroke="#94A3B8" stroke-width="1.2" fill="none"/><path d="M1.5 5.5h11M4.5 1v3M9.5 1v3" stroke="#94A3B8" stroke-width="1.2" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+      </div>
+
+      <div style="display: flex; align-items: center; gap: 5px; margin-bottom: 12px;">
+        <svg width="13" height="13" viewBox="0 0 14 14" fill="none"><rect x="1" y="2" width="12" height="10" rx="1.5" stroke="#475569" stroke-width="1.2" fill="none"/><path d="M3.5 5.5h2.5M3.5 8h4" stroke="#475569" stroke-width="1.2" stroke-linecap="round"/></svg>
+        <span style="font-size: 12px; font-weight: 500; color: #0F172A;">Urgent</span>
+      </div>
+
+      <!-- CTA -->
+      <div id="cta-btn" style="border: 1.5px solid #2563EB; border-radius: 7px; padding: 9px 11px; margin-bottom: 12px; cursor: pointer; display: flex; align-items: center; gap: 8px; background: #EFF6FF; transition: all 0.15s;" onmouseover="this.style.background='#DBEAFE'" onmouseout="this.style.background='#EFF6FF'">
+        <div style="width: 28px; height: 28px; border-radius: 6px; background: #2563EB; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+          <svg width="14" height="14" viewBox="0 0 20 20" fill="none"><path d="M17 3H3C2.45 3 2 3.45 2 4V12C2 12.55 2.45 13 3 13H6L10 17L14 13H17C17.55 13 18 12.55 18 12V4C18 3.45 17.55 3 17 3Z" stroke="#fff" stroke-width="1.5" fill="none" stroke-linejoin="round"/><circle cx="6.5" cy="8" r="1" fill="#fff"/><circle cx="10" cy="8" r="1" fill="#fff"/><circle cx="13.5" cy="8" r="1" fill="#fff"/></svg>
+        </div>
+        <div style="flex: 1;">
+          <p style="font-size: 12px; font-weight: 600; color: #1E40AF; margin: 0;">Discuss this task</p>
+          <p style="font-size: 10px; color: #3B82F6; margin: 1px 0 0;">Start a conversation with colleagues</p>
+        </div>
+        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" style="flex-shrink: 0;"><path d="M6 3.5l4.5 4.5L6 12.5" stroke="#2563EB" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div>
+
+      <div style="border: 1px solid #E2E8F0; border-radius: 6px; padding: 9px 11px;">
+        <p style="font-size: 11px; color: #CBD5E1; margin: 0;">Add a comment</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- SCREEN 2: Conversation creation modal -->
+  <div style="min-height: 520px; background: rgba(15,23,42,0.45); border-radius: 10px; display: flex; align-items: center; justify-content: center; padding: 20px;">
+
+    <div style="background: #fff; border-radius: 12px; width: 100%; max-width: 460px; box-shadow: 0 8px 30px rgba(0,0,0,0.18); overflow: hidden;">
+
+      <!-- Modal header -->
+      <div style="padding: 16px 20px; border-bottom: 1px solid #E2E8F0; display: flex; align-items: center; justify-content: space-between;">
+        <div style="display: flex; align-items: center; gap: 8px;">
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none"><path d="M17 3H3C2.45 3 2 3.45 2 4V12C2 12.55 2.45 13 3 13H6L10 17L14 13H17C17.55 13 18 12.55 18 12V4C18 3.45 17.55 3 17 3Z" stroke="#2563EB" stroke-width="1.5" fill="none" stroke-linejoin="round"/></svg>
+          <span style="font-size: 16px; font-weight: 600; color: #0F172A;">New conversation</span>
+        </div>
+        <svg width="18" height="18" viewBox="0 0 16 16" fill="none" style="cursor: pointer;"><path d="M4 4l8 8M12 4L4 12" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </div>
+
+      <div style="padding: 18px 20px;">
+
+        <!-- Task reference banner -->
+        <div style="background: #F8FAFC; border: 1px solid #E2E8F0; border-radius: 7px; padding: 10px 12px; margin-bottom: 16px; display: flex; align-items: center; gap: 10px;">
+          <div style="width: 28px; height: 28px; border-radius: 6px; background: #EFF6FF; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M4 5h8M4 8h8M4 11h5" stroke="#2563EB" stroke-width="1.3" stroke-linecap="round"/></svg>
+          </div>
+          <div style="flex: 1; min-width: 0;">
+            <p style="font-size: 10px; font-weight: 500; color: #94A3B8; margin: 0; text-transform: uppercase; letter-spacing: 0.3px;">Linked task</p>
+            <p style="font-size: 12px; color: #0F172A; font-weight: 500; margin: 1px 0 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;">Call back regarding results</p>
+          </div>
+          <span style="background: #DBEAFE; color: #1E40AF; font-size: 10px; font-weight: 500; padding: 2px 7px; border-radius: 3px; flex-shrink: 0;">Results</span>
+        </div>
+
+        <!-- Patient (pre-selected) -->
+        <div style="margin-bottom: 14px;">
+          <p style="font-size: 12px; font-weight: 600; color: #0F172A; margin: 0 0 5px;">Patient
+            <span style="display: inline-flex; align-items: center; justify-content: center; width: 14px; height: 14px; border: 1px solid #CBD5E1; border-radius: 50%; font-size: 9px; color: #94A3B8; margin-left: 3px; vertical-align: middle; cursor: pointer;">i</span>
+          </p>
+          <div style="border: 1px solid #2563EB; border-radius: 6px; padding: 8px 10px; background: #F8FAFC; display: flex; align-items: center; gap: 8px;">
+            <div style="width: 26px; height: 26px; border-radius: 50%; background: #DBEAFE; display: flex; align-items: center; justify-content: center; font-size: 9px; color: #1E40AF; font-weight: 600; flex-shrink: 0;">AC</div>
+            <div style="flex: 1;">
+              <p style="font-size: 12px; font-weight: 500; color: #0F172A; margin: 0;">ALBERT Claude</p>
+              <p style="font-size: 10px; color: #64748B; margin: 0;">Male · 7 yrs · 04/04/2019</p>
+            </div>
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" style="cursor: pointer;"><path d="M4 4l8 8M12 4L4 12" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+        </div>
+
+        <!-- Participants -->
+        <div style="margin-bottom: 14px;">
+          <p style="font-size: 12px; font-weight: 600; color: #0F172A; margin: 0 0 5px;">Participants</p>
+
+          <!-- Pre-selected: task creator -->
+          <div style="display: flex; align-items: center; gap: 7px; padding: 6px 0; border-bottom: 1px solid #F1F5F9;">
+            <div style="width: 26px; height: 26px; border-radius: 50%; background: #DBEAFE; display: flex; align-items: center; justify-content: center; font-size: 9px; color: #1E40AF; font-weight: 600;">GD</div>
+            <div style="flex: 1;">
+              <p style="font-size: 12px; font-weight: 500; color: #0F172A; margin: 0;">Guillaume Demo <span style="font-size: 10px; color: #94A3B8; font-weight: 400;">· Task creator</span></p>
+            </div>
+            <svg width="12" height="12" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="#0D9488" stroke-width="1.3" fill="none"/><path d="M5 8.5l2 2 4-4" stroke="#0D9488" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+          </div>
+
+          <!-- Pre-selected: assignee -->
+          <div style="display: flex; align-items: center; gap: 7px; padding: 6px 0; border-bottom: 1px solid #F1F5F9;">
+            <div style="width: 26px; height: 26px; border-radius: 50%; background: #EDE9FE; display: flex; align-items: center; justify-content: center; font-size: 9px; color: #6D28D9; font-weight: 600;">ND</div>
+            <div style="flex: 1;">
+              <p style="font-size: 12px; font-weight: 500; color: #0F172A; margin: 0;">Nathalie Deruytter <span style="font-size: 10px; color: #94A3B8; font-weight: 400;">· Assignee</span></p>
+            </div>
+            <svg width="12" height="12" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6.5" stroke="#0D9488" stroke-width="1.3" fill="none"/><path d="M5 8.5l2 2 4-4" stroke="#0D9488" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+          </div>
+
+          <!-- Add more people -->
+          <div style="margin-top: 8px;">
+            <div style="border: 1px solid #E2E8F0; border-radius: 6px; padding: 8px 10px; display: flex; align-items: center; gap: 7px; cursor: text;">
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><circle cx="7" cy="7" r="5" stroke="#94A3B8" stroke-width="1.3"/><path d="M11 11l3 3" stroke="#94A3B8" stroke-width="1.3" stroke-linecap="round"/></svg>
+              <span style="font-size: 12px; color: #94A3B8;">Add more colleagues...</span>
+            </div>
+            <!-- Suggested contacts -->
+            <div style="display: flex; gap: 6px; margin-top: 6px; flex-wrap: wrap;">
+              <div style="display: flex; align-items: center; gap: 4px; border: 1px solid #E2E8F0; border-radius: 20px; padding: 3px 10px 3px 3px; cursor: pointer; transition: all 0.1s;" onmouseover="this.style.background='#F1F5F9'" onmouseout="this.style.background='transparent'">
+                <div style="width: 20px; height: 20px; border-radius: 50%; background: #FEF3C7; display: flex; align-items: center; justify-content: center; font-size: 8px; color: #92400E; font-weight: 600;">DG</div>
+                <span style="font-size: 11px; color: #475569;">Daboul G.</span>
+                <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M6 3v6M3 6h6" stroke="#94A3B8" stroke-width="1.3" stroke-linecap="round"/></svg>
+              </div>
+              <div style="display: flex; align-items: center; gap: 4px; border: 1px solid #E2E8F0; border-radius: 20px; padding: 3px 10px 3px 3px; cursor: pointer; transition: all 0.1s;" onmouseover="this.style.background='#F1F5F9'" onmouseout="this.style.background='transparent'">
+                <div style="width: 20px; height: 20px; border-radius: 50%; background: #D1FAE5; display: flex; align-items: center; justify-content: center; font-size: 8px; color: #065F46; font-weight: 600;">ML</div>
+                <span style="font-size: 11px; color: #475569;">Martin L.</span>
+                <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M6 3v6M3 6h6" stroke="#94A3B8" stroke-width="1.3" stroke-linecap="round"/></svg>
+              </div>
+              <div style="display: flex; align-items: center; gap: 4px; border: 1px solid #E2E8F0; border-radius: 20px; padding: 3px 10px 3px 3px; cursor: pointer; transition: all 0.1s;" onmouseover="this.style.background='#F1F5F9'" onmouseout="this.style.background='transparent'">
+                <div style="width: 20px; height: 20px; border-radius: 50%; background: #FCE7F3; display: flex; align-items: center; justify-content: center; font-size: 8px; color: #9D174D; font-weight: 600;">SB</div>
+                <span style="font-size: 11px; color: #475569;">Sophie B.</span>
+                <svg width="10" height="10" viewBox="0 0 12 12" fill="none"><path d="M6 3v6M3 6h6" stroke="#94A3B8" stroke-width="1.3" stroke-linecap="round"/></svg>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Title -->
+        <div style="margin-bottom: 14px;">
+          <p style="font-size: 12px; font-weight: 600; color: #0F172A; margin: 0 0 5px;">Conversation title</p>
+          <div style="border: 1px solid #E2E8F0; border-radius: 6px; padding: 9px 10px;">
+            <span style="font-size: 12px; color: #0F172A;">Results follow-up — ALBERT Claude</span>
+          </div>
+          <p style="text-align: right; font-size: 10px; color: #94A3B8; margin: 2px 0 0;">38/100</p>
+        </div>
+
+        <!-- Description -->
+        <div style="margin-bottom: 14px;">
+          <p style="font-size: 12px; font-weight: 600; color: #0F172A; margin: 0 0 5px;">Description <span style="font-weight: 400; color: #94A3B8; font-size: 11px;">(optional)</span></p>
+          <div style="border: 1px solid #E2E8F0; border-radius: 6px; padding: 9px 10px; min-height: 60px;">
+            <span style="font-size: 12px; color: #94A3B8;">Add any relevant context for this conversation...</span>
+          </div>
+        </div>
+
+        <!-- Attached files -->
+        <div style="margin-bottom: 20px;">
+          <div style="display: flex; align-items: center; gap: 8px;">
+            <p style="font-size: 12px; font-weight: 600; color: #0F172A; margin: 0;">Attached files
+              <span style="display: inline-flex; align-items: center; justify-content: center; width: 14px; height: 14px; border: 1px solid #CBD5E1; border-radius: 50%; font-size: 9px; color: #94A3B8; margin-left: 3px; vertical-align: middle; cursor: pointer;">i</span>
+            </p>
+            <div style="display: flex; align-items: center; gap: 4px; border: 1px solid #2563EB; border-radius: 20px; padding: 4px 12px; cursor: pointer; color: #2563EB; font-size: 12px; font-weight: 500;">
+              <svg width="13" height="13" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M3 8h10" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"/></svg>
+              Add files
+            </div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 5px; margin-top: 6px;">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" fill="#FEF3C7"/><path d="M8 5v3M8 10v.5" stroke="#D97706" stroke-width="1.5" stroke-linecap="round"/></svg>
+            <span style="font-size: 11px; color: #D97706; font-style: italic;">Add the patient to attach documents from their file</span>
+          </div>
+        </div>
+
+        <!-- Actions -->
+        <div style="display: flex; align-items: center; gap: 10px; justify-content: flex-end;">
+          <div style="padding: 9px 20px; border-radius: 7px; border: 1px solid #E2E8F0; font-size: 13px; font-weight: 500; color: #475569; cursor: pointer; transition: all 0.1s;" onmouseover="this.style.background='#F8FAFC'" onmouseout="this.style.background='transparent'">Cancel</div>
+          <div style="padding: 9px 24px; border-radius: 7px; background: #2563EB; font-size: 13px; font-weight: 600; color: #fff; cursor: pointer; transition: all 0.1s; display: flex; align-items: center; gap: 6px;" onmouseover="this.style.background='#1D4ED8'" onmouseout="this.style.background='#2563EB'">
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M14 2H2C1.45 2 1 2.45 1 3V10C1 10.55 1.45 11 2 11H5L8 14L11 11H14C14.55 11 15 10.55 15 10V3C15 2.45 14.55 2 14 2Z" stroke="#fff" stroke-width="1.3" fill="none" stroke-linejoin="round"/></svg>
+            Start conversation
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+</div>
+</div>
